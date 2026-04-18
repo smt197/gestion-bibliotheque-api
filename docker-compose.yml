@@ -7,4 +7,4 @@ services:
       - "8000:8000"
     volumes:
       - .:/app
-    # Note: On persist local JSON state in volume
+    

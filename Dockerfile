@@ -8,7 +8,6 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
 
-# Ensure data file is persistent or has permissions if mounted
 RUN touch livres.json && chmod 666 livres.json
 
 EXPOSE 8000
